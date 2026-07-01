@@ -1,0 +1,10 @@
+D:\formulario\Ejercicio1_PlanillaTurnos\Ejercicio1_PlanillaTurnos\bin\Debug\Ejercicio1_PlanillaTurnos.exe.config
+D:\formulario\Ejercicio1_PlanillaTurnos\Ejercicio1_PlanillaTurnos\bin\Debug\Ejercicio1_PlanillaTurnos.exe
+D:\formulario\Ejercicio1_PlanillaTurnos\Ejercicio1_PlanillaTurnos\bin\Debug\Ejercicio1_PlanillaTurnos.pdb
+D:\formulario\Ejercicio1_PlanillaTurnos\Ejercicio1_PlanillaTurnos\obj\Debug\Ejercicio1_PlanillaTurnos.csproj.AssemblyReference.cache
+D:\formulario\Ejercicio1_PlanillaTurnos\Ejercicio1_PlanillaTurnos\obj\Debug\Ejercicio1_PlanillaTurnos.Form1.resources
+D:\formulario\Ejercicio1_PlanillaTurnos\Ejercicio1_PlanillaTurnos\obj\Debug\Ejercicio1_PlanillaTurnos.Properties.Resources.resources
+D:\formulario\Ejercicio1_PlanillaTurnos\Ejercicio1_PlanillaTurnos\obj\Debug\Ejercicio1_PlanillaTurnos.csproj.GenerateResource.cache
+D:\formulario\Ejercicio1_PlanillaTurnos\Ejercicio1_PlanillaTurnos\obj\Debug\Ejercicio1_PlanillaTurnos.csproj.CoreCompileInputs.cache
+D:\formulario\Ejercicio1_PlanillaTurnos\Ejercicio1_PlanillaTurnos\obj\Debug\Ejercicio1_PlanillaTurnos.exe
+D:\formulario\Ejercicio1_PlanillaTurnos\Ejercicio1_PlanillaTurnos\obj\Debug\Ejercicio1_PlanillaTurnos.pdb
